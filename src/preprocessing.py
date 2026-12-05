@@ -86,7 +86,7 @@ def run_preprocessing():
     print(f"  → Training set (FC1-FC3): {len(train_df)} rows")
     print(f"  → Test set (FC4-FC5): {len(test_df)} rows")
     print(f"  → Healthy baseline reference: {len(healthy_ref)} rows")
-    print("✅ Preprocessing and feature engineering complete!")
+    print(" Preprocessing and feature engineering complete!")
 
 if __name__ == "__main__":
     run_preprocessing()

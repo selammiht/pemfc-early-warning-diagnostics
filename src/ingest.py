@@ -67,7 +67,7 @@ def run_ingestion():
     stacks = ["FC1", "FC2", "FC3", "FC4", "FC5"]
     all_stacks = []
     
-    print("⚡ Starting PEMFC Data Ingestion...")
+    print(" Starting PEMFC Data Ingestion...")
     
     # Generate / Ingest datasets for stacks FC1 to FC5
     for idx, stack in enumerate(stacks):

@@ -104,7 +104,7 @@ def train_all_models(healthy_ref: pd.DataFrame, target_far: float = 1.0) -> Dict
     
     print(f"  → PCA Calibrated Threshold: {pca_detector.threshold:.4f}")
     print(f"  → Isolation Forest Calibrated Threshold: {if_detector.threshold:.4f}")
-    print("✅ All models trained and alarm thresholds calibrated!")
+    print(" All models trained and alarm thresholds calibrated!")
     
     return {
         "baseline": baseline,
