@@ -79,7 +79,7 @@ def run_ingestion():
     
     output_path = PROCESSED_DIR / "pemfc_aging_dataset.csv"
     combined_df.to_csv(output_path, index=False)
-    print(f"✅ Ingestion complete! Dataset saved with {len(combined_df):,} records at: {output_path}")
+    print(f" Ingestion complete! Dataset saved with {len(combined_df):,} records at: {output_path}")
 
 if __name__ == "__main__":
     run_ingestion()
